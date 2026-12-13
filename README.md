@@ -1,5 +1,7 @@
 # A Strong Completeness Proof for Reynolds’ Ockhamist Branching-Time Logic
 
+[中文](README.zh-CN.md) | [English](README.md)
+
 **December 10, 2026 · R291**
 
 *Lean 4 formalization*
