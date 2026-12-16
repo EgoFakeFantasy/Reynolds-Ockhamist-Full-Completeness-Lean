@@ -2,6 +2,12 @@
 
 Run `sh verify.sh` at the root of a freshly unpacked copy. The toolchain is Lean 4.33.0-rc1, pinned by `lean-toolchain`; Std is bundled; there are no dependencies to fetch. Python 3 is used for the acceptance checks, not for mathematical inference. `leanchecker --fresh` replays compiled declarations and their transitive imports in another, initially empty Lean kernel environment; this is **not** a second, independently implemented kernel.
 
+## Exact-ray supplement · 16 December 2026
+
+For the additive proof, run `sh verify-rays.sh` at the root of a fresh copy. This starts with `sh verify-strong.sh` (which cleans the project build), directly elaborates the eleven ray modules at trust zero, computes project-local transitive declaration dependencies, and rebuilds an extracted source tree without the old full construction or its endpoints. Use `python3 tools/isolate-rays.py --export NEW_DIRECTORY` to keep a copy of that source tree; the directory must not already exist. The extractor requires the pinned source texts and checks Git blob IDs for the edited slices. Python checks files and logs only; Lean checks the proofs.
+
+See [VERIFICATION_REPORT.md](VERIFICATION_REPORT.md) for the two exact signatures, results, limitations, reproducible commands and metric definitions. The formula-wise acceptance record below and the subsequent strong-completeness extension describe the retained baseline.
+
 ## What theorem is certified?
 
 `Ockhamist.Native.original_full_completeness.{u}` in `Ockhamist/Acceptance.lean`:

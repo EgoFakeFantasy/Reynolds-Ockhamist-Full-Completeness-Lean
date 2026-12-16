@@ -37,3 +37,4 @@ import Ockhamist.BundledTree
 import Ockhamist.Complete
 import Ockhamist.Acceptance
 import Ockhamist.StrongConsequences
+import Ockhamist.RayChecks
