@@ -147,3 +147,77 @@ import Ockhamist
 #print axioms Ockhamist.Native.LocalTests.open_irr_fails
 #print axioms Ockhamist.Native.LocalTests.different_histories_do_not_combine
 #print axioms Ockhamist.Native.saturated_source_of_full_factors
+
+-- Exact ray construction and the independent native endpoints.
+#print axioms Ockhamist.Rays.Prior.irrefl
+#print axioms Ockhamist.Rays.Lt.irrefl
+#print axioms Ockhamist.Rays.Lt.trans
+#print axioms Ockhamist.Rays.exact_union
+#print axioms Ockhamist.Rays.Stage.hist
+#print axioms Ockhamist.Rays.Stage.current_lift
+#print axioms Ockhamist.Rays.Stage.surj
+#print axioms Ockhamist.Rays.Stage.image
+#print axioms Ockhamist.Rays.Stage.truth
+#print axioms Ockhamist.Rays.Stage.saturated
+#print axioms Ockhamist.Rays.Stage.order
+#print axioms Ockhamist.Rays.Stage.index
+#print axioms Ockhamist.Rays.Stage.receiver
+#print axioms Ockhamist.Rays.level_room
+#print axioms Ockhamist.Rays.Prefix.cofinal
+#print axioms Ockhamist.Rays.Prefix.finish
+#print axioms Ockhamist.Rays.Prefix.endpoint_iff
+#print axioms Ockhamist.Rays.Graft.below
+#print axioms Ockhamist.Rays.Graft.ordered
+#print axioms Ockhamist.Rays.Graft.Pay.ray
+#print axioms Ockhamist.Rays.Graft.Supply.present
+#print axioms Ockhamist.Rays.Graft.start_stage
+#print axioms Ockhamist.Rays.Receiver.cut
+#print axioms Ockhamist.Rays.Receiver.ordinary
+#print axioms Ockhamist.Rays.Receiver.strict_cut
+#print axioms Ockhamist.Rays.Receiver.repair
+#print axioms Ockhamist.Rays.Stage.trace_maximal
+#print axioms Ockhamist.Rays.Stage.Extends.trans
+#print axioms Ockhamist.Rays.Stage.no_delayed_bypass
+#print axioms Ockhamist.Rays.Stage.packet
+#print axioms Ockhamist.Rays.Stage.below_fresh
+#print axioms Ockhamist.Rays.Stage.fresh_separate
+#print axioms Ockhamist.Rays.Stage.sweep
+#print axioms Ockhamist.Rays.Stage.preserved
+#print axioms Ockhamist.Rays.Stage.exhausted
+#print axioms Ockhamist.Rays.Stage.extend_once
+#print axioms Ockhamist.Rays.Stage.full_extension
+#print axioms Ockhamist.Rays.full_of_zeros
+#print axioms Ockhamist.Rays.full_representation
+#print axioms Ockhamist.Native.source_from_premises
+#print axioms Ockhamist.Native.bare_sound
+#print axioms Ockhamist.Native.strong_completeness_simplified
+#print axioms Ockhamist.Native.original_full_completeness_simplified
+#print axioms Ockhamist.Native.full_iff_simplified
+#print axioms Ockhamist.Native.consistent_iff_realised_simplified
+#print axioms Ockhamist.Native.actual_compactness_simplified
+#print axioms Ockhamist.Native.local_consequence_compactness_simplified
+#print axioms Ockhamist.Rays.Stage.entry
+#print axioms Ockhamist.Rays.Stage.limit_extends
+#print axioms Ockhamist.Native.finite_test
+#print axioms Ockhamist.Native.source_exists_simplified
+#print axioms Ockhamist.Native.theory_iff_simplified
+
+set_option pp.universes true
+#check Ockhamist.Construction.full_representation
+#check Ockhamist.Native.full_iff
+#check Ockhamist.Native.original_full_completeness
+#check Ockhamist.Native.original_strong_completeness
+#check Ockhamist.Native.actual_compactness
+#check Ockhamist.Native.consistent_iff_actually_satisfiable
+#check Ockhamist.Native.local_consequence_compactness
+#check Ockhamist.Rays.full_of_zeros
+#check Ockhamist.Rays.full_representation
+#check Ockhamist.Native.source_from_premises
+#check Ockhamist.Native.strong_completeness_simplified
+#check Ockhamist.Native.original_full_completeness_simplified
+#check Ockhamist.Native.full_iff_simplified
+#check Ockhamist.Native.consistent_iff_realised_simplified
+#check Ockhamist.Native.actual_compactness_simplified
+#check Ockhamist.Native.local_consequence_compactness_simplified
+#check Ockhamist.Native.source_exists_simplified
+#check Ockhamist.Native.theory_iff_simplified
